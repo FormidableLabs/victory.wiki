@@ -1,1 +1,1 @@
-Welcome to the victory wiki!
+<img src="https://cloud.githubusercontent.com/assets/768965/14862059/a6b7f1f2-0c64-11e6-9201-eb3fadb0db4f.png" width="523px" height="408px" alt="Welcome to the Victory wiki!" />
