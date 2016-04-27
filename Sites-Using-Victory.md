@@ -1,5 +1,5 @@
 Do you use Victory? Don’t be shy, [edit this page](https://github.com/FormidableLabs/victory/wiki/Sites-Using-Victory/_edit)!
 
-- Ookla
+- [Ookla](http://www.ookla.com/)
 - [Postmark](https://status.postmarkapp.com/)
-- Viacom
+- [Viacom](http://www.viacom.com/)
